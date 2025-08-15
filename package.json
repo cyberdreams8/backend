@@ -1,0 +1,16 @@
+{
+  "name": "nethra",
+  "version": "1.0.0",
+  "description": "learning backend",
+  "license": "ISC",
+  "author": "Nethra",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  }
+}
